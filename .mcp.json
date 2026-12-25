@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "octoque": {
+      "type": "http",
+      "url": "https://api.octoque.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "octoque": {
+    "type": "http",
+    "url": "https://api.octoque.com/mcp",
+    "headers": {
+      "Authorization": "Bearer ${env:OCTOQUE_API_KEY}"
+    }
+  }
+}

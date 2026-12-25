@@ -1,0 +1,23 @@
+{
+  "name": "octoque-agent",
+  "owner": {
+    "name": "Octoque",
+    "url": "https://octoque.com"
+  },
+  "metadata": {
+    "description": "Octoque for AI agents: schedule and post to 11 social platforms at golden hour",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "octoque",
+      "source": "./",
+      "description": "Schedule one video or post to Instagram, TikTok, YouTube, LinkedIn, X and 6 more platforms, each at its golden hour. CLI skill plus the hosted MCP server.",
+      "version": "0.1.0",
+      "homepage": "https://octoque.com/developers/cli",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["social-media", "scheduling", "golden-hour"]
+    }
+  ]
+}
