@@ -34,8 +34,8 @@ when you enable it and keeps it in Claude Code's credential store.
 
 ### Cursor plugin
 
-The `.cursor-plugin/` folder holds the same skill and MCP server for Cursor. The MCP server reads `OCTOQUE_API_KEY`
-from your environment.
+The `.cursor-plugin/` folder and `mcp.json` hold the same skill and MCP server for Cursor. The MCP server reads
+`OCTOQUE_API_KEY` from your environment: make a key in Octoque under **Settings, Developers & AI**.
 
 ## What's here
 
@@ -44,7 +44,8 @@ from your environment.
 | `SKILL.md` | The skill (Agent Skills format) |
 | `skills/octoque/SKILL.md` | The same file, where plugins look for it |
 | `.claude-plugin/` | Claude Code plugin and marketplace manifests |
-| `.cursor-plugin/` | Cursor plugin, marketplace and MCP manifests |
+| `.cursor-plugin/` | Cursor plugin and marketplace manifests |
+| `mcp.json` | The MCP server for Cursor |
 | `.mcp.json` | The hosted MCP server for the Claude Code plugin |
 
 ## Safety
