@@ -14,6 +14,14 @@ npx skills add zenproductsai/octoque-agent
 
 `npx skills add` installs the skill for Claude Code, Cursor, Codex, Gemini CLI and the other agents it supports.
 
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/zenproductsai/octoque-agent
+```
+
+Then `/mcp auth octoque` signs you in to Octoque in the browser (no key to paste).
+
 ### Claude Code plugin
 
 ```text

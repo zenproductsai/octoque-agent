@@ -1,0 +1,11 @@
+{
+  "name": "octoque",
+  "version": "1.0.0",
+  "description": "Schedule posts to 11 social platforms, each at its golden hour.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "octoque": {
+      "httpUrl": "https://api.octoque.com/mcp"
+    }
+  }
+}
