@@ -1,10 +1,59 @@
-# Octoque agent skill
+<p align="center">
+  <img src="assets/hero.png" alt="Octo, the Octoque octopus, with Instagram, TikTok, YouTube, Facebook, LinkedIn, X, Threads, Bluesky, Pinterest, Google and Reddit" width="720">
+</p>
 
-Lets an AI agent schedule and post for you with [Octoque](https://octoque.com): one video to Instagram, TikTok,
-YouTube, LinkedIn, X, Facebook, Threads, Pinterest, Bluesky, Reddit and Google Business Profile, each platform at its
-golden hour. The agent drafts and shows you what will go out; nothing is sent until you say yes.
+<h1 align="center">Octoque: post everywhere by asking your AI</h1>
 
-## Install
+<p align="center">
+  Tell Claude, ChatGPT, Cursor or Gemini what to post. Octoque schedules it to 11 platforms,<br>
+  each at the hour its audience is most active, and nothing goes out without your yes.
+</p>
+
+<p align="center">
+  <a href="https://claude.ai/directory/octoque"><b>Add to Claude</b></a> ·
+  <a href="https://octoque.com/agents">Other AI apps</a> ·
+  <a href="https://octoque.com/signup">Start your free trial</a>
+</p>
+
+---
+
+## What it feels like
+
+You write one caption. Your assistant does the rest:
+
+<p align="center">
+  <img src="assets/claude-chat.png" alt="Claude schedules a mango lassi video to Instagram, TikTok and YouTube at each platform's golden hour after asking permission" width="640">
+</p>
+
+Things people ask:
+
+- "Schedule this video to Instagram, TikTok and YouTube Shorts at golden hour this week."
+- "Turn this blog post into a LinkedIn post and an X thread, and schedule both for tomorrow."
+- "Plan next week: one post a day on Threads and Bluesky. Save them as drafts so I can check."
+- "What didn't post this week, and why? Retry anything that can go again."
+- "How did yesterday's Reel do compared with the TikTok?"
+
+## Why creators use it
+
+- **One post, 11 platforms.** Instagram, TikTok, YouTube, LinkedIn, X, Facebook, Threads, Pinterest, Bluesky, Reddit
+  and Google Business Profile, with a caption written for each.
+- **Golden hour, every time.** Each platform gets its own best hour for your audience, not one time for all of them.
+- **You stay in charge.** Your assistant shows you the post, platforms and times first, and only schedules it after
+  you say yes. For TikTok it asks who should see it.
+- **Told within minutes if something fails,** with the reason in plain words and a one-step retry.
+- **Results in one place:** views, likes, comments and shares per platform.
+
+Try Octoque free for 7 days (a card is required). Plans and prices: [octoque.com/pricing](https://octoque.com/pricing).
+
+## Set it up
+
+**Claude (claude.ai, desktop and phone):** open [Octoque in the Claude directory](https://claude.ai/directory/octoque)
+and choose **Connect**. Sign in to Octoque and you're done. Step-by-step guides for every app:
+[octoque.com/agents](https://octoque.com/agents).
+
+The rest of this page is for agents that install skills and plugins from this repo.
+
+## Install the skill and plugins
 
 ```bash
 npm install -g octoque          # the CLI the skill drives
