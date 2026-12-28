@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs Node.js 20.10 or newer, the octoque CLI (npm install -g octoque), an Octoque account and an API key.
 metadata:
   homepage: https://octoque.com/developers/cli
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Octoque
